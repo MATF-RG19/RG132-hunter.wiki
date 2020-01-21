@@ -1,0 +1,1 @@
+Sada suma sadrzi mede koji predstavljaju mete. Promenjen je ugao gledanja. U narednoj nedelji treba da dodam komande koje ce se zadavati uz pomoc misa. 
