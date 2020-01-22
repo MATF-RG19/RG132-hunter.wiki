@@ -1,0 +1,1 @@
+Ove nedeleje sam dodala nisan i tada shvatila sam da je manja soba prakticnija za igraca tako da sam ponovo omogucila kretanje po toj manjoj sobi odnosno sumi. Omogucila sam gadjanje meda i njihovo nestajanje pri pogotku. Treba jos da se doda neka animacija nad medvedima i da ispis vremena i poena bude u toku igrice na ekranu umesto na kraju u terminalu.
